@@ -305,11 +305,7 @@ this for you.
 - Weights sync tuning knobs (`SWIFT_UPDATE_WEIGHTS_BUCKET_SIZE`,
   `--move_model_batches`) are exported/forwarded by the script and safe to
   adjust for slow interconnects.
-- The recorded training run used Ascend NPUs with vLLM server-mode rollouts.
-  The launcher also supports GPU configurations; validate your hardware and
-  framework versions with a smoke test. `USE_ASCEND_NPU=1` enables NPU-specific
-  tuning. Some multi-server/NPU configurations require ms-swift features or
-  patches that are not included in this release.
+
 
 ## Known limitations
 
